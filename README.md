@@ -49,11 +49,13 @@ models/tedface_flow_final.pt
 
 ## Facial descriptors
 
-The model consumes a 3072-dimensional DINOv2 ViT-L/14 descriptor formed by
-concatenating the normalized class token, mean-pooled patch tokens, and max-pooled
-patch tokens. Input images to the released extractor must already follow the study's
-privacy-preserving periocular preprocessing: frontal primary gaze, iris alignment,
-nasal-bridge/eyebrow crop, and ocular occlusion band.
+The model consumes a 3072-dimensional DINOv2 ViT-L/14 descriptor formed by concatenating the normalized class token,
+mean-pooled patch tokens, and max-pooled patch tokens.
+
+For feature extraction, use a frontal photograph taken in primary gaze with the eyes visible.
+Align the image using the irises, then crop the periocular region to include the eyebrows and nasal bridge.
+
+Ocular occlusion bands were applied only to photographs shown in the manuscript figures to protect participant privacy.
 
 ```bash
 python code/preprocessing/extract_dinov2_features.py \
