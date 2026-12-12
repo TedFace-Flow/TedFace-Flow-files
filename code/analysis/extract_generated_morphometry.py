@@ -25,7 +25,7 @@ def extract_task(task: tuple[str, str]) -> dict[str, object] | None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Extract JMS morphometry from generated TotalSegmentator masks."
+        description="Extract rectus-muscle morphometry from generated TotalSegmentator masks."
     )
     parser.add_argument("--mask-dir", type=Path, required=True)
     parser.add_argument("--output-csv", type=Path, required=True)
