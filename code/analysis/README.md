@@ -79,7 +79,7 @@ reassignment across all eight muscles and both measurement types.
 
 | Input | Description |
 |---|---|
-| Reference CT masks | Segmentation masks derived from clinical CT images. |
+| Reference CT masks | A JSON manifest containing a `data` list with `anon_id` and `label` (CT segmentation mask path) for each patient. |
 | Generated masks | Segmentation masks derived from generated orbital proxy images. |
 | Reference measurement CSV | Patient-level muscle volume and MCSA measurements from clinical CT. |
 | Generated measurement CSV | Patient-level muscle measurements for each inference run. |
