@@ -39,7 +39,7 @@ def extract_task(task: tuple[str, str]) -> dict[str, object] | None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Extract JMS morphometry from reference CT-derived masks."
+        description="Extract rectus-muscle morphometry from reference CT-derived masks."
     )
     parser.add_argument("--dataset-json", type=Path, required=True)
     parser.add_argument("--output-csv", type=Path, required=True)
