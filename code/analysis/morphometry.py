@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared rectus-muscle morphometry used by all JMS analyses.
+"""Rectus-muscle morphometry for TedFace-Flow.
 
 MCSA is estimated orthogonally to the muscle's principal axis. The principal axis is
 fitted on the largest connected component, while all voxels carrying the anatomical
