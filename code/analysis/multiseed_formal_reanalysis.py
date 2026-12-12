@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""JMS multi-seed morphology-reference and patient-correspondence analysis."""
+"""TedFace-Flow multi-seed morphology-reference and patient-correspondence analysis."""
 
 from __future__ import annotations
 
