@@ -1,7 +1,7 @@
 {
   "data": [
     {
-      "anon_id": "EXAMPLE_0001",
+      "anon_id": "P0001",
       "image": "data/example_latent.nii.gz",
       "label": "data/example_mask.nii.gz",
       "dino_feature_path": "data/example_dinov2_feature.pt",
